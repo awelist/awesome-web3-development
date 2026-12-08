@@ -72,6 +72,7 @@
 ## Blockchain APIs and Services
 
 - **[Alchemy](https://www.alchemy.com/)** - A platform offering blockchain APIs and developer tools for building dApps.
+- **[IMBA Wallet Agent API & MCP](https://api-docs.imbawallet.com/agent)** - Ed25519-signed OpenAPI 3.0.3 prepaid spend API and MIT MCP servers for issuing crypto-funded virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ digital gift cards with zero crypto-withdrawal endpoints.
 - **[Infura](https://infura.io/)** - A scalable API for connecting to the Ethereum network and IPFS.
 - **[QuickNode](https://www.quicknode.com/)** - A service providing fast and reliable blockchain APIs.
 - **[Moralis](https://moralis.io/)** - A Web3 development platform offering APIs, SDKs, and tools for building dApps.
