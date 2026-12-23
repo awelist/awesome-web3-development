@@ -76,6 +76,7 @@
 - **[QuickNode](https://www.quicknode.com/)** - A service providing fast and reliable blockchain APIs.
 - **[Moralis](https://moralis.io/)** - A Web3 development platform offering APIs, SDKs, and tools for building dApps.
 - **[The Graph API](https://thegraph.com/)** - An API for querying blockchain data using subgraphs.
+- **[Mooncatcher Wire](https://www.mooncatcherwire.com/)** - Free live crypto news wire ranked by market impact with search, RSS feeds, trading Signals, daily AI digest, and a free no-key MCP server.
 
 ## Educational Resources
 
