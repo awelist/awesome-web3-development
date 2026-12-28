@@ -1,41 +1,85 @@
-doc "Awesome Name" {
+doc "Awesome Web3 Development" {
   badges [
     custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
     custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
     custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
     custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
     custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
-  |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | > A curated list of awesome resources, tools, frameworks, libraries, and educational content for Web3 Development. Web3 represents the next evolution of the internet, characterized by decentralized applications (dApps), smart contracts, and blockchain technology.
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "General Resources" {
+    | - **[What is Web3?](https://ethereum.org/en/web3/)** - An introduction to Web3 and its core concepts by Ethereum.org.
+    | - **[The Web3 Foundation](https://web3.foundation/)** - An organization supporting the development of decentralized technologies and protocols.
+    | - **[Web3.js Documentation](https://web3js.readthedocs.io/)** - The official documentation for Web3.js, a JavaScript library for interacting with the Ethereum blockchain.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Getting Started with Web3" {
+    | - **[How to Get Started with Web3 Development](https://www.freecodecamp.org/news/get-started-with-web3-development/)** - A beginner-friendly guide to Web3 development.
+    | - **[Build Your First dApp](https://docs.alchemy.com/docs/how-to-build-a-dapp)** - A step-by-step tutorial on building your first decentralized application.
+    | - **[What is a dApp?](https://ethereum.org/en/developers/docs/dapps/)** - An overview of decentralized applications and their architecture.
+    | - **[Web3 Development Tools](https://web3.tools/)** - A comprehensive list of tools for building and testing Web3 applications.
   }
 
-  section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+  section "Web3 Development Frameworks" {
+    | - **[Truffle Suite](https://trufflesuite.com/)** - A development framework for building, testing, and deploying smart contracts on Ethereum.
+    | - **[Hardhat](https://hardhat.org/)** - A popular development environment for compiling, testing, and debugging Ethereum dApps.
+    | - **[Foundry](https://book.getfoundry.sh/)** - A fast, modular toolkit for Ethereum development, focused on smart contract testing and deployment.
+    | - **[Brownie](https://eth-brownie.readthedocs.io/en/stable/)** - A Python-based framework for Ethereum smart contract development.
+    | - **[Embark](https://framework.embarklabs.io/)** - A comprehensive framework for developing and deploying decentralized applications.
+  }
+
+  section "Smart Contract Development" {
+    | - **[Solidity](https://soliditylang.org/)** - The most widely used programming language for writing Ethereum smart contracts.
+    | - **[Vyper](https://vyper.readthedocs.io/en/stable/)** - A Python-based smart contract language focused on simplicity and security.
+    | - **[OpenZeppelin Contracts](https://docs.openzeppelin.com/contracts/)** - A library of secure and reusable smart contract components.
+    | - **[MythX](https://mythx.io/)** - A smart contract security analysis tool for finding vulnerabilities.
+    | - **[Solidity by Example](https://solidity-by-example.org/)** - A collection of Solidity examples for learning smart contract development.
+  }
+
+  section "Web3 Libraries and Tools" {
+    | - **[Web3.js](https://web3js.readthedocs.io/)** - A JavaScript library for interacting with the Ethereum blockchain and smart contracts.
+    | - **[Ethers.js](https://docs.ethers.io/)** - A lightweight JavaScript library for interacting with the Ethereum blockchain.
+    | - **[Moralis SDK](https://moralis.io/)** - A toolkit for building and scaling Web3 applications, with APIs for authentication and data storage.
+    | - **[WalletConnect](https://walletconnect.com/)** - A protocol for connecting dApps with mobile wallets via QR code scanning.
+    | - **[The Graph](https://thegraph.com/)** - An indexing protocol for querying blockchain data using subgraphs.
+  }
+
+  section "Decentralized Storage" {
+    | - **[IPFS (InterPlanetary File System)](https://ipfs.io/)** - A decentralized storage network for storing and sharing data.
+    | - **[Arweave](https://www.arweave.org/)** - A blockchain-based storage protocol designed for permanent, decentralized data storage.
+    | - **[Filecoin](https://filecoin.io/)** - A decentralized storage network built on IPFS, incentivizing users to share storage space.
+    | - **[Pinata](https://pinata.cloud/)** - A service for managing and pinning IPFS files for decentralized storage.
+    | - **[Web3.Storage](https://web3.storage/)** - A service for storing data using IPFS and Filecoin, tailored for Web3 applications.
+  }
+
+  section "Blockchain APIs and Services" {
+    | - **[Alchemy](https://www.alchemy.com/)** - A platform offering blockchain APIs and developer tools for building dApps.
+    | - **[Infura](https://infura.io/)** - A scalable API for connecting to the Ethereum network and IPFS.
+    | - **[QuickNode](https://www.quicknode.com/)** - A service providing fast and reliable blockchain APIs.
+    | - **[Moralis](https://moralis.io/)** - A Web3 development platform offering APIs, SDKs, and tools for building dApps.
+    | - **[The Graph API](https://thegraph.com/)** - An API for querying blockchain data using subgraphs.
+  }
+
+  section "Educational Resources" {
+    | - **[Mastering Ethereum](https://github.com/ethereumbook/ethereumbook)** - An open-source book by Andreas M. Antonopoulos and Gavin Wood covering Ethereum and smart contract development.
+    | - **[CryptoZombies](https://cryptozombies.io/)** - A gamified platform for learning smart contract development using Solidity.
+    | - **[Buildspace](https://buildspace.so/)** - A platform offering courses on building Web3 and blockchain applications.
+    | - **[Web3 University](https://www.web3.university/)** - A collection of free courses and resources for learning Web3 development.
+    | - **[Ethereum 101 by Binance Academy](https://academy.binance.com/en/articles/what-is-ethereum)** - An introductory guide to Ethereum and Web3.
+  }
+
+  section "Community and Forums" {
+    | - **[Reddit: r/web3](https://www.reddit.com/r/web3/)** - A subreddit focused on discussions about Web3 development and decentralized applications.
+    | - **[Discord: Web3 Developers](https://discord.gg/web3devs)** - A Discord server for developers building Web3 projects.
+    | - **[Telegram: Web3 Builders](https://t.me/web3builders)** - A Telegram group for Web3 developers and enthusiasts.
+    | - **[Ethereum Stack Exchange](https://ethereum.stackexchange.com/)** - A Q&A platform for developers working on Ethereum and Web3 projects.
+    | - **[GitHub: Web3 Community](https://github.com/web3community)** - A GitHub organization for open-source Web3 projects and resources.
   }
 
   section "Contribute" {
@@ -45,17 +89,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
   }
 }
